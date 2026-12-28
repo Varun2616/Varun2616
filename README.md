@@ -30,7 +30,7 @@ Official data on all 38 districts of Bihar, on one map, with this project's own 
 
 ## Also built
 
-- **[Prompt Auto-Saver](https://github.com/Varun2616/auto-saver)**: a browser extension that saves drafts of what you type on sites you switch on, such as ChatGPT, Gemini or Claude, and keeps them in your browser for up to 48 hours. After a page reloads, open the extension once to resume saving.
+- **[Prompt Auto-Saver](https://github.com/Varun2616/auto-saver)**: a browser extension that saves drafts of what you type on sites you switch on, such as ChatGPT, Gemini or Claude, and keeps them in your browser for about 48 hours, so a crash or refresh doesn't lose them.
 - **[CampusAuth](https://github.com/Varun2616/CampusAuth)**: an Android app that signs you in to IIT Palakkad's Wi-Fi automatically, even while mobile data is on.
 
 ## Contributing to
