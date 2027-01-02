@@ -14,11 +14,11 @@ More than 600 tools for PDFs, images, video, code and data. Your files never lea
 
 ### Movie Matcher
 
-Swipe through films alone or in a room with friends until you agree on one. It has over 1,200 films, with vetoes and tiebreakers.
+Swipe through films alone or in a room with friends until you agree on one. It has more than 51,000 films and series, with vetoes and tiebreakers.
 
 **[Open the app](https://movie-matcher-liard.vercel.app)** · [Code](https://github.com/Varun2616/movie-matcher)
 
-<a href="https://movie-matcher-liard.vercel.app"><img src="assets/movie-matcher.png" alt="Movie Matcher start screen with solo and group options" width="600"></a>
+<a href="https://movie-matcher-liard.vercel.app"><img src="assets/movie-matcher.png" alt="Movie Matcher start screen with tickets to start a room, join a room or pick solo" width="600"></a>
 
 ### Bihar Regional Plan
 
